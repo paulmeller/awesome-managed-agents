@@ -26,6 +26,9 @@
 - [Giving Companies More Control Over Their AI Agents, With NVIDIA](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia) - Claude article on running Managed Agents with self-hosted sandboxes and NVIDIA OpenShell as the sandbox runtime, which blocks every action unless a policy rule allows it and logs each decision.
 - [The Components of Agent Memory](https://www.anthropic.com/research/components-of-agent-memory) - Anthropic research post on how Claude organizes memory with dreaming, with evaluations run on Managed Agents, published November 2026.
 - [Self-Hosted Claude Managed Agents Announcement](https://claude.com/resources/articles/self-hosted-claude-managed-agents) - Private beta announcement of running the whole Managed Agents service, including harness, sandboxes, credentials, and session history, in your own cloud or on-premise, with model requests sent to Anthropic, a cloud provider, or your own gateway.
+- [Claude Managed Agents Product Page](https://claude.com/platform/claude-managed-agents) - Official Claude platform page for Claude Managed Agents.
+- [Claude Managed Agents for Amazon Bedrock Announcement](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock) - Anthropic announcement of Claude Managed Agents in public preview on Amazon Bedrock.
+- [AWS What's New: Claude Managed Agents for Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/) - AWS release note announcing Claude Managed Agents for Amazon Bedrock in preview.
 
 ## SDKs
 
@@ -96,6 +99,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Self-Hosted Quickstart](https://platform.claude.com/docs/en/managed-agents/self-hosted/quickstart) - Start the self-hosted server, its PostgreSQL database, and sandbox workers on one machine with Docker Compose and run a first session in a sandbox container.
 - [Differences from the Hosted Service](https://platform.claude.com/docs/en/managed-agents/self-hosted/differences) - Which features only a self-hosted server has, such as a choice of inference provider and single sign-on, which hosted features are missing, and which behave differently.
 - [Deploy Self-Hosted Managed Agents on Kubernetes](https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes) - Install the self-hosted server and its sandboxes on a GKE cluster with the two Helm charts in the release archive, then run a first session in a sandbox pod.
+- [Claude Managed Agents for Amazon Bedrock Docs](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html) - Amazon Bedrock user guide for building and running stateful Claude Managed Agents on AWS.
 
 ## Tutorials and Guides
 
@@ -148,6 +152,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [How to Secure Claude Managed Agents](https://thepromptdigest.com/en/articles/secure-claude-managed-agents-network-vault-credentials-approvals-33ec332a923f) - The Prompt Digest guide built from Anthropic's three security pages, covering limited networking, vault credentials, web tool domain lists, permission policies, budgets, the stop procedure, and a pre-launch review worksheet.
 - [Claude Managed Agents Memory: How to Audit, Restore and Redact](https://thepromptdigest.com/en/articles/claude-managed-agents-memory-audit-restore-redact-what-agent-97d2f770a6e4) - The Prompt Digest guide to memory store versions, restoring with a `content_sha256` precondition, and redaction, with a local Python script that audits a version history.
 - [Unblocking Code Review with Claude Managed Agents](https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests) - Claude Cookbook guide showing how to find, prove, and fix pull request bugs on Claude Managed Agents using a custom verification tool.
+- [Run Your First Agent on Amazon Bedrock AgentCore Runtime](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-first-agent.html) - Step-by-step Amazon Bedrock walkthrough for creating an agent, starting a session, and streaming responses.
 
 ## Community Projects
 
