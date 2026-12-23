@@ -26,6 +26,9 @@
 - [Giving Companies More Control Over Their AI Agents, With NVIDIA](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia) - Claude article on running Managed Agents with self-hosted sandboxes and NVIDIA OpenShell as the sandbox runtime, which blocks every action unless a policy rule allows it and logs each decision.
 - [The Components of Agent Memory](https://www.anthropic.com/research/components-of-agent-memory) - Anthropic research post on how Claude organizes memory with dreaming, with evaluations run on Managed Agents, published November 2026.
 - [Self-Hosted Claude Managed Agents Announcement](https://claude.com/resources/articles/self-hosted-claude-managed-agents) - Private beta announcement of running the whole Managed Agents service, including harness, sandboxes, credentials, and session history, in your own cloud or on-premise, with model requests sent to Anthropic, a cloud provider, or your own gateway.
+- [Claude Managed Agents Product Page](https://claude.com/platform/claude-managed-agents) - Official Claude platform page for Claude Managed Agents.
+- [Claude Managed Agents for Amazon Bedrock Announcement](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock) - Anthropic announcement of Claude Managed Agents in public preview on Amazon Bedrock.
+- [AWS What's New: Claude Managed Agents for Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/) - AWS release note announcing Claude Managed Agents for Amazon Bedrock in preview.
 
 ## SDKs
 
@@ -96,6 +99,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Self-Hosted Quickstart](https://platform.claude.com/docs/en/managed-agents/self-hosted/quickstart) - Start the self-hosted server, its PostgreSQL database, and sandbox workers on one machine with Docker Compose and run a first session in a sandbox container.
 - [Differences from the Hosted Service](https://platform.claude.com/docs/en/managed-agents/self-hosted/differences) - Which features only a self-hosted server has, such as a choice of inference provider and single sign-on, which hosted features are missing, and which behave differently.
 - [Deploy Self-Hosted Managed Agents on Kubernetes](https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes) - Install the self-hosted server and its sandboxes on a GKE cluster with the two Helm charts in the release archive, then run a first session in a sandbox pod.
+- [Claude Managed Agents for Amazon Bedrock Docs](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html) - Amazon Bedrock user guide for building and running stateful Claude Managed Agents on AWS.
 
 ## Tutorials and Guides
 
@@ -147,6 +151,8 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Building your first managed agent](https://academy.claude.com/courses/claude-platform-101/building-your-first-managed-agent) - Claude Academy lesson from Claude Platform 101 that builds a minimal agent, environment, and session, and explains why to open the event stream before sending the kickoff message.
 - [How to Secure Claude Managed Agents](https://thepromptdigest.com/en/articles/secure-claude-managed-agents-network-vault-credentials-approvals-33ec332a923f) - The Prompt Digest guide built from Anthropic's three security pages, covering limited networking, vault credentials, web tool domain lists, permission policies, budgets, the stop procedure, and a pre-launch review worksheet.
 - [Claude Managed Agents Memory: How to Audit, Restore and Redact](https://thepromptdigest.com/en/articles/claude-managed-agents-memory-audit-restore-redact-what-agent-97d2f770a6e4) - The Prompt Digest guide to memory store versions, restoring with a `content_sha256` precondition, and redaction, with a local Python script that audits a version history.
+- [Unblocking Code Review with Claude Managed Agents](https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests) - Claude Cookbook guide showing how to find, prove, and fix pull request bugs on Claude Managed Agents using a custom verification tool.
+- [Run Your First Agent on Amazon Bedrock AgentCore Runtime](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-first-agent.html) - Step-by-step Amazon Bedrock walkthrough for creating an agent, starting a session, and streaming responses.
 
 ## Community Projects
 
@@ -180,6 +186,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Claude Managed Agents on Buddy Sandboxes](https://github.com/buddy/claude-managed-agents) - Self-hosted control plane that runs an orchestrator sandbox and one worker sandbox per session via `ant beta:worker run`, in webhook or polling mode.
 - [OmniRun Claude Managed Agents Worker](https://github.com/a14a-org/omnirun-claude-managed-agents-worker) - Self-hosted worker that runs Managed Agents tool calls in OmniRun Firecracker microVMs on your own infrastructure.
 - [omnara-ai/omnara](https://github.com/omnara-ai/omnara) - Apache-2.0 managed agent platform positioned as a self-hostable alternative to Claude Managed Agents and OpenAI's Agents API, running agents on any model with tools, secrets, permissions, and streaming built in.
+- [qaml-ai/run](https://github.com/qaml-ai/run) - Open-source runtime for durable AI agents built on Cloudflare Workers with Claude Managed Agents compatibility.
 
 ## Integrations
 
@@ -189,6 +196,8 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [AG-UI](https://github.com/ag-ui-protocol/ag-ui/tree/main/integrations/claude-managed-agents) - `@ag-ui/claude-managed-agents` adapter that maps each AG-UI thread to one managed session and streams agent messages, thinking, and tool calls back as AG-UI events, with TypeScript, Python, and .NET versions.
 - [Precleared](https://precleared.dev/docs/claude-managed-agents) - Remote MCP server that checks whether a cold email to an address is allowed before an agent drafts it, with a ready-made agent definition.
 - [Arcjet](https://docs.arcjet.com/guards/claude-managed-agents/) - JavaScript and Python guard adapter that screens inbound `user.message` text for prompt injection and gates custom tools on `agent.custom_tool_use` with rate limits and PII detection, failing closed by default.
+- [LiteLLM Agent Control Plane](https://github.com/LiteLLM-Labs/litellm-agent-control-plane) - Unified control plane for calling agents including Claude Managed Agents, OpenCode, Hermes, Cursor Agents API, and DeepAgents.
+- [terraform-anthropic-agent-fleet](https://github.com/petricbranko/terraform-anthropic-agent-fleet) - Terraform module that manages a fleet of Claude Managed Agents and their sandbox environments from YAML and Markdown files.
 
 ## Articles and Press
 
@@ -221,6 +230,8 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Claude Managed Agents: Who Secures What](https://www.formal.ai/blog/claude-managed-agents-security/) - Formal breakdown of what Anthropic secures and what stays with you, with quotes from the risks page, notes from five small API probes run on November 9, 2026, and session runtime pricing.
 - [Self-Hosted Claude Managed Agents Keeps Agent Credentials in Your Environment](https://www.helpnetsecurity.com/2026/11/12/anthropic-self-hosted-claude-managed-agents/) - Help Net Security on the November 12, 2026 private beta, what the customer operates, and the four security principles behind Managed Agents.
 - [Anthropic Lets Customers Self-Host Claude Managed Agents](https://www.unite.ai/anthropic-lets-customers-self-host-claude-managed-agents/) - Unite.AI on the self-hosted server architecture, inference provider choices, the PostgreSQL 16 requirement, and hosted features such as scheduled deployments, dreams, and webhooks that are unavailable.
+- [Introducing Claude Managed Agents for Amazon Bedrock (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/) - AWS Machine Learning blog post announcing the preview of Claude Managed Agents on Amazon Bedrock.
+- [Claude Managed Agents worked example: the same agent, hosted by the vendor](https://spencerclark.dev/blog/your-agent-their-infrastructure/) - Worked comparison rebuilding a bill-splitting agent on Claude Managed Agents, covering file-based agent config, structured validation, evals, crash recovery, and costs.
 
 ## Videos and Talks
 
@@ -246,6 +257,8 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Claude Agent SDK](https://platform.claude.com/docs/en/agent-sdk/overview) - Same engine as Managed Agents, exposed as a library you run on your own infrastructure.
 - [Claude Code](https://claude.ai/code) - Agentic coding CLI by Anthropic, built on the same underlying technology.
 - [Anthropic Skills](https://github.com/anthropics/skills) - Official Claude Code skills repository.
+- [skrun](https://github.com/skrun-dev/skrun) - Open-source multi-model alternative to Claude Managed Agents that deploys Agent Skills as HTTP APIs.
+- [Awaken](https://github.com/awakenworks/awaken) - Self-hosted durable AI agent platform and embedded Rust SDK with persistent sessions, approvals, sandboxes, and Managed Agents support.
 
 ## Automated Updates
 
