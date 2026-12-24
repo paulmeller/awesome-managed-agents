@@ -29,6 +29,10 @@
 - [Claude Managed Agents Product Page](https://claude.com/platform/claude-managed-agents) - Official Claude platform page for Claude Managed Agents.
 - [Claude Managed Agents for Amazon Bedrock Announcement](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock) - Anthropic announcement of Claude Managed Agents in public preview on Amazon Bedrock.
 - [AWS What's New: Claude Managed Agents for Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/) - AWS release note announcing Claude Managed Agents for Amazon Bedrock in preview.
+- [Scaling Managed Agents with stable interfaces](https://www.anthropic.com/research/managed-agents) - Anthropic research article on designing Managed Agents around interfaces that stay stable as harnesses and models evolve.
+- [Memory for Claude Managed Agents](https://claude.com/changelog/managed-agents-memory-beta) - Anthropic changelog announcing beta cross-session memory for agents built on Claude Managed Agents.
+- [Auto mode for custom tools in Claude Managed Agents](https://claude.com/changelog/auto-mode-for-custom-tools) - Anthropic changelog announcing beta permission policies, including auto mode, for custom tools on Claude Managed Agents.
+- [MCP Tasks on Claude Managed Agents](https://claude.com/changelog/mcp-tasks-on-claude-managed-agents) - Anthropic changelog announcing beta support for long-running MCP Tasks (up to 24 hours) on Claude Managed Agents.
 
 ## SDKs
 
@@ -187,6 +191,9 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [OmniRun Claude Managed Agents Worker](https://github.com/a14a-org/omnirun-claude-managed-agents-worker) - Self-hosted worker that runs Managed Agents tool calls in OmniRun Firecracker microVMs on your own infrastructure.
 - [omnara-ai/omnara](https://github.com/omnara-ai/omnara) - Apache-2.0 managed agent platform positioned as a self-hostable alternative to Claude Managed Agents and OpenAI's Agents API, running agents on any model with tools, secrets, permissions, and streaming built in.
 - [qaml-ai/run](https://github.com/qaml-ai/run) - Open-source runtime for durable AI agents built on Cloudflare Workers with Claude Managed Agents compatibility.
+- [checkfu/checkfu](https://github.com/checkfu/checkfu) - Open-source managed agents runtime on Cloudflare Workers, SQLite Durable Objects, and Pi positioned as an alternative to Claude Managed Agents.
+- [runtide-ai/runtide](https://github.com/runtide-ai/runtide) - Rust control plane and embeddable harness for the Claude Managed Agents API with drop-in Anthropic SDK compatibility.
+- [Sorne](https://github.com/mykytasch/Sorne) - Open-source native desktop workspace for the Anthropic API and Claude Managed Agents.
 
 ## Integrations
 
