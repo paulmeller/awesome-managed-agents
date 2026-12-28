@@ -33,6 +33,7 @@
 - [Memory for Claude Managed Agents](https://claude.com/changelog/managed-agents-memory-beta) - Anthropic changelog announcing beta cross-session memory for agents built on Claude Managed Agents.
 - [Auto mode for custom tools in Claude Managed Agents](https://claude.com/changelog/auto-mode-for-custom-tools) - Anthropic changelog announcing beta permission policies, including auto mode, for custom tools on Claude Managed Agents.
 - [MCP Tasks on Claude Managed Agents](https://claude.com/changelog/mcp-tasks-on-claude-managed-agents) - Anthropic changelog announcing beta support for long-running MCP Tasks (up to 24 hours) on Claude Managed Agents.
+- [The Evolution of Agentic Surfaces: Building with Claude Managed Agents](https://claude.com/resources/articles/building-with-claude-managed-agents) - Anthropic article on why and how teams build and deploy production agents with Claude Managed Agents, published June 10, 2026.
 
 ## SDKs
 
@@ -104,6 +105,11 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Differences from the Hosted Service](https://platform.claude.com/docs/en/managed-agents/self-hosted/differences) - Which features only a self-hosted server has, such as a choice of inference provider and single sign-on, which hosted features are missing, and which behave differently.
 - [Deploy Self-Hosted Managed Agents on Kubernetes](https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes) - Install the self-hosted server and its sandboxes on a GKE cluster with the two Helm charts in the release archive, then run a first session in a sandbox pod.
 - [Claude Managed Agents for Amazon Bedrock Docs](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html) - Amazon Bedrock user guide for building and running stateful Claude Managed Agents on AWS.
+- [Async Tools](https://platform.claude.com/docs/en/managed-agents/async-tools) - Let the agent keep working and respond to your messages while its tool calls run.
+- [Workload Authorization Grants](https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants) - Let an agent call an OAuth-protected MCP server as itself, with no secret for you to store.
+- [Claude Managed Agents for Amazon Bedrock](https://platform.claude.com/docs/en/managed-agents/amazon-bedrock) - Set up the SDK to call Claude Managed Agents on Amazon Bedrock, and see what differs from the other guides.
+- [Claude API Restrictions in Limited Sandboxes](https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls) - Check whether the Claude API rejects calls from your limited cloud sandboxes, how the errors look, and what to do about them.
+- [Cloud Sandbox Reference](https://platform.claude.com/docs/en/managed-agents/cloud-sandboxes-reference) - Pre-installed packages, databases, and utilities available in cloud sandboxes.
 
 ## Tutorials and Guides
 
@@ -194,6 +200,8 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [checkfu/checkfu](https://github.com/checkfu/checkfu) - Open-source managed agents runtime on Cloudflare Workers, SQLite Durable Objects, and Pi positioned as an alternative to Claude Managed Agents.
 - [runtide-ai/runtide](https://github.com/runtide-ai/runtide) - Rust control plane and embeddable harness for the Claude Managed Agents API with drop-in Anthropic SDK compatibility.
 - [Sorne](https://github.com/mykytasch/Sorne) - Open-source native desktop workspace for the Anthropic API and Claude Managed Agents.
+- [AstraBox](https://github.com/Colton-z/AstraBox) - Open-source, self-hosted alternative to Claude Managed Agents for running Claude Code, Codex, Hermes, DeepSeek Harness, and Pi as managed agents on your own infrastructure.
+- [agentdiff](https://github.com/weslayer/agentdiff) - Shows what your Claude Managed Agents could newly do if a Terraform plan were applied, reading the plan without Anthropic credentials.
 
 ## Integrations
 
@@ -205,6 +213,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Arcjet](https://docs.arcjet.com/guards/claude-managed-agents/) - JavaScript and Python guard adapter that screens inbound `user.message` text for prompt injection and gates custom tools on `agent.custom_tool_use` with rate limits and PII detection, failing closed by default.
 - [LiteLLM Agent Control Plane](https://github.com/LiteLLM-Labs/litellm-agent-control-plane) - Unified control plane for calling agents including Claude Managed Agents, OpenCode, Hermes, Cursor Agents API, and DeepAgents.
 - [terraform-anthropic-agent-fleet](https://github.com/petricbranko/terraform-anthropic-agent-fleet) - Terraform module that manages a fleet of Claude Managed Agents and their sandbox environments from YAML and Markdown files.
+- [provider-claude-managed-agents](https://github.com/agentkourier/provider-claude-managed-agents) - Unofficial Crossplane provider that keeps Claude Managed Agents agents, environments, vaults, vault credentials, skills, and memory stores in line with namespaced Kubernetes resources.
 
 ## Articles and Press
 
