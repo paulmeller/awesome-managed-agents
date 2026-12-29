@@ -34,6 +34,7 @@
 - [Auto mode for custom tools in Claude Managed Agents](https://claude.com/changelog/auto-mode-for-custom-tools) - Anthropic changelog announcing beta permission policies, including auto mode, for custom tools on Claude Managed Agents.
 - [MCP Tasks on Claude Managed Agents](https://claude.com/changelog/mcp-tasks-on-claude-managed-agents) - Anthropic changelog announcing beta support for long-running MCP Tasks (up to 24 hours) on Claude Managed Agents.
 - [The Evolution of Agentic Surfaces: Building with Claude Managed Agents](https://claude.com/resources/articles/building-with-claude-managed-agents) - Anthropic article on why and how teams build and deploy production agents with Claude Managed Agents, published June 10, 2026.
+- [How ABC Legal turned every employee into a builder with Claude Managed Agents](https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents) - Anthropic case study on how ABC Legal deployed a governed fleet of specialized agents with Claude Managed Agents.
 
 ## SDKs
 
@@ -110,6 +111,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Claude Managed Agents for Amazon Bedrock](https://platform.claude.com/docs/en/managed-agents/amazon-bedrock) - Set up the SDK to call Claude Managed Agents on Amazon Bedrock, and see what differs from the other guides.
 - [Claude API Restrictions in Limited Sandboxes](https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls) - Check whether the Claude API rejects calls from your limited cloud sandboxes, how the errors look, and what to do about them.
 - [Cloud Sandbox Reference](https://platform.claude.com/docs/en/managed-agents/cloud-sandboxes-reference) - Pre-installed packages, databases, and utilities available in cloud sandboxes.
+- [Run one sandbox per session](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-per-session) - Give each session its own self-hosted sandbox with the Helm chart on Kubernetes, a spawn script, or the SDK poller.
 
 ## Tutorials and Guides
 
@@ -163,6 +165,8 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Claude Managed Agents Memory: How to Audit, Restore and Redact](https://thepromptdigest.com/en/articles/claude-managed-agents-memory-audit-restore-redact-what-agent-97d2f770a6e4) - The Prompt Digest guide to memory store versions, restoring with a `content_sha256` precondition, and redaction, with a local Python script that audits a version history.
 - [Unblocking Code Review with Claude Managed Agents](https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests) - Claude Cookbook guide showing how to find, prove, and fix pull request bugs on Claude Managed Agents using a custom verification tool.
 - [Run Your First Agent on Amazon Bedrock AgentCore Runtime](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-first-agent.html) - Step-by-step Amazon Bedrock walkthrough for creating an agent, starting a session, and streaming responses.
+- [Build a client for async tools](https://platform.claude.com/docs/en/managed-agents/async-tools-tutorial) - Tutorial that builds a complete client running a slow custom tool in the background while sending messages to the agent.
+- [Managed Agents tutorial: production setup](https://platform.claude.com/cookbook/managed-agents-cma-operate-in-production) - Claude Cookbook tutorial on vault-backed MCP credentials, human-in-the-loop and budget webhooks, data residency, and resource lifecycle management.
 
 ## Community Projects
 
@@ -202,6 +206,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Sorne](https://github.com/mykytasch/Sorne) - Open-source native desktop workspace for the Anthropic API and Claude Managed Agents.
 - [AstraBox](https://github.com/Colton-z/AstraBox) - Open-source, self-hosted alternative to Claude Managed Agents for running Claude Code, Codex, Hermes, DeepSeek Harness, and Pi as managed agents on your own infrastructure.
 - [agentdiff](https://github.com/weslayer/agentdiff) - Shows what your Claude Managed Agents could newly do if a Terraform plan were applied, reading the plan without Anthropic credentials.
+- [realmroot/enbor](https://github.com/realmroot/enbor) - Open-source, self-hostable control and execution plane for durable agents, described by its authors as an alternative to Claude Managed Agents.
 
 ## Integrations
 
