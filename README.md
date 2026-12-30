@@ -47,6 +47,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [C# SDK](https://www.nuget.org/packages/Anthropic) - Install with `dotnet add package Anthropic`.
 - [Ruby SDK](https://rubygems.org/gems/anthropic) - Install with `bundle add anthropic`.
 - [PHP SDK](https://packagist.org/packages/anthropic-ai/sdk) - Install with `composer require anthropic-ai/sdk`.
+- [req_managed_agents](https://github.com/cash-mckeeman/req_managed_agents) - Elixir client that runs agent sessions across Claude Managed Agents, Bedrock AgentCore, or a local loop, with tools executing locally.
 
 ## CLI
 
@@ -112,6 +113,9 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Claude API Restrictions in Limited Sandboxes](https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls) - Check whether the Claude API rejects calls from your limited cloud sandboxes, how the errors look, and what to do about them.
 - [Cloud Sandbox Reference](https://platform.claude.com/docs/en/managed-agents/cloud-sandboxes-reference) - Pre-installed packages, databases, and utilities available in cloud sandboxes.
 - [Run one sandbox per session](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-per-session) - Give each session its own self-hosted sandbox with the Helm chart on Kubernetes, a spawn script, or the SDK poller.
+- [Self-Hosted Risk Detection](https://platform.claude.com/docs/en/managed-agents/self-hosted/risk-detection) - Official guide to daily risk reviews of self-hosted agent sessions, with alerts and automatic pausing of risky agents.
+- [Self-Hosted Inference Provider](https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider) - Official guide to sending self-hosted model calls to Amazon Bedrock, Google Cloud, Microsoft Foundry, or a custom model gateway.
+- [Self-Hosted Agent Identity and Credentials](https://platform.claude.com/docs/en/managed-agents/self-hosted/agent-identity) - Official guide to short-lived agent identity tokens, storing vault credentials in a secret manager, and keeping secrets out of sandboxes.
 
 ## Tutorials and Guides
 
@@ -167,6 +171,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Run Your First Agent on Amazon Bedrock AgentCore Runtime](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-first-agent.html) - Step-by-step Amazon Bedrock walkthrough for creating an agent, starting a session, and streaming responses.
 - [Build a client for async tools](https://platform.claude.com/docs/en/managed-agents/async-tools-tutorial) - Tutorial that builds a complete client running a slow custom tool in the background while sending messages to the agent.
 - [Managed Agents tutorial: production setup](https://platform.claude.com/cookbook/managed-agents-cma-operate-in-production) - Claude Cookbook tutorial on vault-backed MCP credentials, human-in-the-loop and budget webhooks, data residency, and resource lifecycle management.
+- [Claude Managed Agents on EKS](https://awslabs.github.io/accelerated-compute-tutorials/open-agents/claude-managed-agents-eks/) - AWS Labs tutorial on running self-hosted sandboxes for Claude Managed Agents on Amazon EKS.
 
 ## Community Projects
 
@@ -219,6 +224,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [LiteLLM Agent Control Plane](https://github.com/LiteLLM-Labs/litellm-agent-control-plane) - Unified control plane for calling agents including Claude Managed Agents, OpenCode, Hermes, Cursor Agents API, and DeepAgents.
 - [terraform-anthropic-agent-fleet](https://github.com/petricbranko/terraform-anthropic-agent-fleet) - Terraform module that manages a fleet of Claude Managed Agents and their sandbox environments from YAML and Markdown files.
 - [provider-claude-managed-agents](https://github.com/agentkourier/provider-claude-managed-agents) - Unofficial Crossplane provider that keeps Claude Managed Agents agents, environments, vaults, vault credentials, skills, and memory stores in line with namespaced Kubernetes resources.
+- [Managed Agent Web + Slack](https://github.com/ryfeus/managed-agent-web-slack) - Reference application on AWS for continuing the same Claude Managed Agents conversation between a web app and Slack.
 
 ## Articles and Press
 
