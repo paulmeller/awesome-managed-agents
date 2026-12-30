@@ -198,6 +198,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Arcjet](https://docs.arcjet.com/guards/claude-managed-agents/) - JavaScript and Python guard adapter that screens inbound `user.message` text for prompt injection and gates custom tools on `agent.custom_tool_use` with rate limits and PII detection, failing closed by default.
 - [LiteLLM Agent Control Plane](https://github.com/LiteLLM-Labs/litellm-agent-control-plane) - Unified control plane for calling agents including Claude Managed Agents, OpenCode, Hermes, Cursor Agents API, and DeepAgents.
 - [terraform-anthropic-agent-fleet](https://github.com/petricbranko/terraform-anthropic-agent-fleet) - Terraform module that manages a fleet of Claude Managed Agents and their sandbox environments from YAML and Markdown files.
+- [Depot](https://depot.dev/docs/managed-agents/claude-managed-agents) - Runs the self-hosted environment for Claude Managed Agents in Depot sandboxes, so Anthropic keeps the agent loop while commands and file operations execute on x86-64 or ARM64 machines you size.
 
 ## Articles and Press
 
