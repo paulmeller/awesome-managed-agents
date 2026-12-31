@@ -172,6 +172,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Build a client for async tools](https://platform.claude.com/docs/en/managed-agents/async-tools-tutorial) - Tutorial that builds a complete client running a slow custom tool in the background while sending messages to the agent.
 - [Managed Agents tutorial: production setup](https://platform.claude.com/cookbook/managed-agents-cma-operate-in-production) - Claude Cookbook tutorial on vault-backed MCP credentials, human-in-the-loop and budget webhooks, data residency, and resource lifecycle management.
 - [Claude Managed Agents on EKS](https://awslabs.github.io/accelerated-compute-tutorials/open-agents/claude-managed-agents-eks/) - AWS Labs tutorial on running self-hosted sandboxes for Claude Managed Agents on Amazon EKS.
+- [Building Effective Agent Automations](https://claude.dev/blog/building-effective-agent-automations/) - Anthropic walkthrough by Lance Martin and CJ Avilla of a Claude Managed Agents reference implementation that reads Slack and GitHub sources on a schedule, tracks what changed, and posts updates, with common failure modes.
 
 ## Community Projects
 
@@ -212,6 +213,8 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [AstraBox](https://github.com/Colton-z/AstraBox) - Open-source, self-hosted alternative to Claude Managed Agents for running Claude Code, Codex, Hermes, DeepSeek Harness, and Pi as managed agents on your own infrastructure.
 - [agentdiff](https://github.com/weslayer/agentdiff) - Shows what your Claude Managed Agents could newly do if a Terraform plan were applied, reading the plan without Anthropic credentials.
 - [realmroot/enbor](https://github.com/realmroot/enbor) - Open-source, self-hostable control and execution plane for durable agents, described by its authors as an alternative to Claude Managed Agents.
+- [pr-autopilot](https://github.com/notowen333/pr-autopilot) - Drives a GitHub pull request until a reviewer bot approves it and CI is green, running on Claude Managed Agents for Amazon Bedrock with a sandbox on AgentCore Runtime.
+- [AI Agent Architectures](https://github.com/fityoullc/ai-agent-architectures) - Companion code that runs nine ways of arranging Claude, including a Claude Managed Agents coordinator with two specialist agents, on the same 40 support emails and scores them on one answer key.
 
 ## Integrations
 
@@ -278,6 +281,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [Build a Research Agent with Claude Managed Agents (Part 2 of 4)](https://ai.engineer/talks/FGftGOzfohc-build-research-agent-claude-managed-agents-part) - Priyanka Phatak and Gabe Cemaj build from a console-created joke agent to a research desk that reads SEC filings, delegates analysis, saves memory, and grades its own work.
 - [Scheduled Agents, Dreaming and Q&A: Claude Managed Agents (Part 3 of 4)](https://ai.engineer/talks/qJtcEDc_WJU) - Company-research demo connecting session fan-out, scheduled work, and memory improvement, followed by Q&A on evaluation, observability, and tenancy.
 - [Claude Managed Agents Q&A: Evals, CI/CD and Multi-Tenancy (Part 4 of 4)](https://ai.engineer/talks/QSeaZ6qHyXs-claude-managed-agents-q-evals-ci-cd) - Q&A on versioning agent definitions, choosing workspace boundaries, evaluating real behavior, and keeping a coordinator responsive.
+- [Claude Managed Agents in 14 Minutes](https://www.youtube.com/watch?v=bpCoNCabjXI) - Developers Digest video introducing Claude Managed Agents.
 
 ## Related Products
 
