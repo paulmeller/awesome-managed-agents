@@ -231,7 +231,7 @@ All SDKs expose Managed Agents under `client.beta.agents`, `client.beta.environm
 - [terraform-anthropic-agent-fleet](https://github.com/petricbranko/terraform-anthropic-agent-fleet) - Terraform module that manages a fleet of Claude Managed Agents and their sandbox environments from YAML and Markdown files.
 - [provider-claude-managed-agents](https://github.com/agentkourier/provider-claude-managed-agents) - Unofficial Crossplane provider that keeps Claude Managed Agents agents, environments, vaults, vault credentials, skills, and memory stores in line with namespaced Kubernetes resources.
 - [Managed Agent Web + Slack](https://github.com/ryfeus/managed-agent-web-slack) - Reference application on AWS for continuing the same Claude Managed Agents conversation between a web app and Slack.
-- [Anthropic Terraform Provider](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform) - Official Anthropic Terraform provider for managing Claude Platform resources, including Managed Agents agents and environments, as code.
+- [Anthropic Terraform Provider](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform) - Official Anthropic Terraform provider for managing Claude Platform resources as code, including the agents and environments used by Managed Agents.
 
 ## Articles and Press
 
